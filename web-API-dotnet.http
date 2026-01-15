@@ -4,3 +4,38 @@ GET {{web_API_dotnet_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+
+GET {{web_API_dotnet_HostAddress}}/pizza/
+Accept: application/json
+
+###
+
+GET {{web_API_dotnet_HostAddress}}/pizza/3
+Accept: application/json
+
+###
+
+POST {{web_API_dotnet_HostAddress}}/pizza/
+Content-Type: application/json
+
+{
+    "name": "Hawaii",
+    "isGlutenFree": false
+}
+###
+
+PUT {{web_API_dotnet_HostAddress}}/pizza/3
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Hawaiian",
+    "isGlutenFree": true
+}
+
+###
+
+DELETE {{web_API_dotnet_HostAddress}}/pizza/3
+
+###
